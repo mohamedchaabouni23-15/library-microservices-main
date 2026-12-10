@@ -1,0 +1,19 @@
+# Build output
+target/
+*project.build.directory*/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Maven wrapper jar / Spring Initializr help
+.mvn/wrapper/maven-wrapper.jar
+HELP.md
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local Git repo used by the Config Server (re-created with `git init`, see README)
+Config-server/src/main/resources/MyConfig/.git/

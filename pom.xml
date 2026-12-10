@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>com.ecommerce</groupId>
+    <artifactId>projet-ds</artifactId>
+    <version>1.0</version>
+    <!-- "pom" = ce projet ne contient pas de code, il regroupe juste les microservices -->
+    <packaging>pom</packaging>
+
+    <!-- la liste des microservices (= noms des dossiers) -->
+    <modules>
+        <module>Config-server</module>
+        <module>livre-service</module>
+        <module>emprunt-service</module>
+        <module>proxy-service</module>
+        <module>discovery-service</module>
+        <!-- on ajoutera ici : livre-service, emprunt-service, proxy-service -->
+    </modules>
+</project>
