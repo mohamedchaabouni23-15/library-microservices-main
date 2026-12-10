@@ -155,4 +155,4 @@ curl -X POST http://localhost:8083/emprunt-service/emprunts \
 
 Academic project — *Distributed Applications Development* module, 3rd year Computer Science (GLSI), IIT Sfax, 2026.
 
-**Author:** Mouhamed Yessine Louati — [LinkedIn](https://www.linkedin.com/in/yessine-louati-047254330/) · [GitHub](https://github.com/louatiyessine)
+**Author:** Mohamed Chaabouni — [LinkedIn](https://www.linkedin.com/in/chaabouni-mohamed/) · 
